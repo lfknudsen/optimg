@@ -8,8 +8,6 @@ current directory and every subdirectory:
 resampling function
 3. run OptiPNG (lossless compression)
 
-Due to OptiPNG's limits, it is *not* concurrent.
-
 ## Dependencies
 
 Dependencies must be installed on your PATH:\
@@ -33,6 +31,9 @@ Options:
                             Must be a number in the range 0-7 inclusive. Higher numbers
                             optimise better (with diminishing returns) but the process
                             takes longer. Default value: 2.
+
+-s                          Perform the operations sequentially rather than
+                            in parallel.
 
 -min <integer>              An image with a dimension below this number of pixels
                             will never be resized. Default value: 4000.
